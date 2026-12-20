@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Basic Electrical Engineering self-learning portfolio by Vipul Shamrao Kagankar.">
+  <title>Vipul Kagankar | BEE Engineering Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home"><span class="brand-mark">V</span><span>VK<span class="brand-dot">.</span></span></a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="nav">
+      <a href="#about">About</a><a href="#learning">Learning</a><a href="#circuits">Circuits</a><a href="#results">Results</a><a href="#contact" class="nav-cta">Portfolio details ↗</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> ENGINEERING • SELF-LEARNING PORTFOLIO</div>
+        <h1>Exploring the<br><span>language of circuits.</span></h1>
+        <p class="hero-lead">A practical study of DC networks and AC circuits through theoretical analysis and LTspice simulation.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#circuits">Explore the work <span>↘</span></a><a class="text-link" href="#about">About this portfolio</a></div>
+        <div class="hero-meta"><div><strong>04</strong><span>Circuits studied</span></div><div><strong>02</strong><span>DC networks</span></div><div><strong>02</strong><span>AC circuits</span></div></div>
+      </div>
+      <div class="hero-art" aria-label="Abstract electronic circuit illustration">
+        <div class="art-grid"></div><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="chip"><span class="chip-label">BEE / 26EEEF102</span><div class="chip-symbol">∿</div><span class="chip-caption">ANALYSE · SIMULATE · VERIFY</span></div>
+        <span class="node node-a"></span><span class="node node-b"></span><span class="node node-c"></span>
+        <div class="art-tag tag-top">DC / AC</div><div class="art-tag tag-bottom">LTspice workflow</div>
+      </div>
+    </section>
+
+    <section class="identity-strip">
+      <div><span class="strip-label">STUDENT</span><strong>Vipul Shamrao Kagankar</strong></div>
+      <div><span class="strip-label">SRN</span><strong>02FE26BCI005</strong></div>
+      <div><span class="strip-label">ROLL NUMBER</span><strong>405</strong></div>
+      <div><span class="strip-label">DIVISION</span><strong>D</strong></div>
+    </section>
+
+    <section class="section content-section" id="about">
+      <div class="section-heading"><div><div class="eyebrow">01 / OVERVIEW</div><h2>About this portfolio</h2></div><p>This portfolio documents the BEE self-learning activity, from assigned component values to circuit simulation and verification.</p></div>
+      <div class="about-grid">
+        <article class="about-card"><span class="card-kicker">COURSE</span><h3>Basic Electrical Engineering</h3><p class="muted">Course code: 26EEEF102</p><p>The activity focuses on understanding electrical networks, observing circuit behaviour, and comparing simulation results with theoretical calculations.</p></article>
+        <article class="about-card dark-card"><span class="card-kicker">OBJECTIVE</span><h3>Understand by doing.</h3><p>Build each assigned circuit in LTspice, inspect relevant waveforms and operating values, then verify the results using circuit theory.</p><div class="mini-line"></div><span class="card-kicker">CORE METHOD</span><strong>Calculate → Simulate → Compare</strong></article>
+      </div>
+    </section>
+
+    <section class="section content-section" id="learning">
+      <div class="section-heading"><div><div class="eyebrow">02 / APPROACH</div><h2>Learning objectives</h2></div><p>The work is organised around four practical stages.</p></div>
+      <div class="steps-grid">
+        <article class="step-card"><span>01</span><h3>Understand</h3><p>Identify circuit topology, components, nodes and source specifications.</p></article>
+        <article class="step-card"><span>02</span><h3>Calculate</h3><p>Use appropriate electrical principles to determine expected circuit behaviour.</p></article>
+        <article class="step-card"><span>03</span><h3>Simulate</h3><p>Construct the circuits in LTspice and capture operating points and waveforms.</p></article>
+        <article class="step-card"><span>04</span><h3>Verify</h3><p>Compare theoretical values with LTspice measurements and explain differences.</p></article>
+      </div>
+    </section>
+
+    <section class="section content-section circuits-section" id="circuits">
+      <div class="section-heading"><div><div class="eyebrow">03 / CIRCUIT STUDIES</div><h2>Four circuits. One workflow.</h2></div><p>Assigned component values are taken from the course spreadsheet for serial number 165, Division D.</p></div>
+      <div class="circuit-grid">
+        <article class="circuit-card"><div class="circuit-top"><span class="circuit-number">01</span><span class="type-pill">DC NETWORK</span></div><h3>Bridge network</h3><p>A resistive bridge network supplied by a DC source. The specified verification quantity is current through R3.</p><div class="value-list"><div><span>Source voltage</span><b>9.1 V</b></div><div><span>R1 · R2 · R3</span><b>714 · 747 · 444 Ω</b></div><div><span>R4 · R5 · R6 · R7</span><b>543 · 342 · 529 · 335 Ω</b></div><div><span>Reference I(R3)</span><b>0.4321 mA</b></div></div><a href="#results" class="card-link">View verification details ↗</a><div class="media-placeholder">Add LTspice schematic / result image</div></article>
+        <article class="circuit-card"><div class="circuit-top"><span class="circuit-number">02</span><span class="type-pill">DC NETWORK</span></div><h3>Ladder network</h3><p>A DC resistor ladder with three shunt branches. The specified verification quantity is current through R3.</p><div class="value-list"><div><span>Source voltage</span><b>17.2 V</b></div><div><span>R1 · R2 · R3</span><b>559 · 607 · 788 Ω</b></div><div><span>R4 · R5 · R6</span><b>764 · 153 · 342 Ω</b></div><div><span>Reference I(R3)</span><b>6.4913 mA</b></div></div><a href="#results" class="card-link">View verification details ↗</a><div class="media-placeholder">Add LTspice schematic / result image</div></article>
+        <article class="circuit-card"><div class="circuit-top"><span class="circuit-number">03</span><span class="type-pill ac-pill">AC · SERIES RLC</span></div><h3>Series RLC circuit</h3><p>Study the voltage drops across R, L and C, along with current and instantaneous power waveforms.</p><div class="value-list"><div><span>Source</span><b>25.8 V peak · 50 Hz</b></div><div><span>Resistance</span><b>368 Ω</b></div><div><span>Inductance</span><b>235 mH</b></div><div><span>Capacitance</span><b>98 µF</b></div><div><span>Reference current</span><b>69.670 mA peak</b></div><div><span>Reference phase</span><b>+6.411°</b></div></div><a href="#results" class="card-link">View verification details ↗</a><div class="media-placeholder">Add LTspice schematic / waveform image</div></article>
+        <article class="circuit-card"><div class="circuit-top"><span class="circuit-number">04</span><span class="type-pill ac-pill">AC · SERIES RL</span></div><h3>Series RL circuit</h3><p>Observe the phase relationship between voltage and current and the voltage drops across R and L.</p><div class="value-list"><div><span>Source</span><b>27.9 V peak · 50 Hz</b></div><div><span>Resistance</span><b>274 Ω</b></div><div><span>Inductance</span><b>231 mH</b></div><div><span>Reference current</span><b>98.431 mA peak</b></div><div><span>Reference phase</span><b>+14.835°</b></div></div><a href="#results" class="card-link">View verification details ↗</a><div class="media-placeholder">Add LTspice schematic / waveform image</div></article>
+      </div>
+    </section>
+
+    <section class="section content-section results-section" id="results">
+      <div class="section-heading"><div><div class="eyebrow">04 / VERIFICATION</div><h2>Results & comparison</h2></div><p>These are the reference values supplied in the student data sheet. Simulation measurements must be added after running and checking each LTspice model.</p></div>
+      <div class="notice"><span class="notice-icon">i</span><div><strong>Simulation evidence still to be inserted</strong><p>Do not label the spreadsheet reference values as measured LTspice results. Add screenshots and measured values in the spaces provided after completing the simulations.</p></div></div>
+      <div class="table-wrap"><table><thead><tr><th>Circuit</th><th>Quantity to verify</th><th>Spreadsheet reference</th><th>LTspice result</th><th>Difference</th></tr></thead><tbody>
+        <tr><td>01 · DC bridge</td><td>Current through R3</td><td>0.4321 mA</td><td>To be added</td><td>To be calculated</td></tr>
+        <tr><td>02 · DC ladder</td><td>Current through R3</td><td>6.4913 mA</td><td>To be added</td><td>To be calculated</td></tr>
+        <tr><td>03 · Series RLC</td><td>Peak / RMS current</td><td>69.670 / 49.264 mA</td><td>To be added</td><td>To be calculated</td></tr>
+        <tr><td>04 · Series RL</td><td>Peak / RMS current</td><td>98.431 / 69.601 mA</td><td>To be added</td><td>To be calculated</td></tr>
+      </tbody></table></div>
+      <div class="evidence-grid"><div class="evidence-box"><span>SCHEMATIC EVIDENCE</span><h3>LTspice circuit screenshots</h3><p>Replace this panel with clear screenshots of the four completed schematics.</p></div><div class="evidence-box"><span>WAVEFORM EVIDENCE</span><h3>Simulation plots</h3><p>Add voltage, current and power plots required by the assignment.</p></div></div>
+    </section>
+
+    <section class="section conclusion" id="contact"><div class="eyebrow">05 / PORTFOLIO SUMMARY</div><h2>From circuit theory<br>to simulation evidence.</h2><p>This portfolio brings together the assigned circuit data, theoretical work and simulation evidence for the Basic Electrical Engineering self-learning activity.</p><div class="footer-details"><span>VIPUL SHAMRAO KAGANKAR</span><span>SRN 02FE26BCI005</span><span>ROLL NO. 405 · DIVISION D</span></div></section>
+  </main>
+  <footer><span>© 2026 · BEE Engineering Portfolio</span><a href="#home">Back to top ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
